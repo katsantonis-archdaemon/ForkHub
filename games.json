@@ -1,0 +1,33 @@
+[
+  {
+    "id": "example-game-001",
+    "name": "Example Game",
+    "description": "Replace this entry with your first real catalog entry. Copy the block for each additional game.",
+    "category": "Action",
+    "version": "1.0",
+    "release_date": "2026-01-01",
+    "size": "1.2 GB",
+    "android_version": "8.0+",
+    "architecture": "arm64-v8a",
+    "ram_minimum": "2GB",
+    "ram_recommended": "4GB",
+    "cpu_minimum": "Snapdragon 660 or equivalent",
+    "gpu_minimum": "Adreno 512 or equivalent",
+    "cover_url": "https://raw.githubusercontent.com/katsantonis-archdaemon/ForkHub/main/covers/example-game-001.jpg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/katsantonis-archdaemon/ForkHub/main/screenshots/example-game-001-1.jpg"
+    ],
+    "download_url": "https://github.com/katsantonis-archdaemon/example-port/releases/download/v1.0/example-game.zip",
+    "video_url": "",
+    "featured": false,
+    "versions": [],
+    "parts": [],
+    "iso_url": "",
+    "iso_size": "",
+    "iso_parts": [],
+    "uploader_name": "ForkHub",
+    "uploader_email": "",
+    "github_repo": "https://github.com/katsantonis-archdaemon/example-port",
+    "added_at": 1764450000000
+  }
+]
