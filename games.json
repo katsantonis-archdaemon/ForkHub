@@ -14,9 +14,7 @@
     "cpu_minimum": "N/A",
     "gpu_minimum": "N/A",
     "cover_url": "https://raw.githubusercontent.com/katsantonis-archdaemon/ForkHub/refs/heads/main/images/covers/GTA-5.png",
-    "screenshots": [
-      "https://raw.githubusercontent.com/katsantonis-archdaemon/ForkHub/refs/heads/main/images/screenshots/GTA-5.jpg"
-    ],
+    "screenshots": [],
     "download_url": "https://ts.buzzheavier.com/d/cxmawkcuevop?v=aLiX0xdQGFP5dA6CyVWPfBS9QpsJ7w9h64r4hrp0LKcFntR3Yu4Ph-lYukL5yXcqiruHR0m9tJBfg40p18vCa-TTVhy7LebTGU64H7OvqcylSwPp_31nwxOXRAFd5tOGeCc6HPOvcMEktdusvoTDSxGDcOg0RQBbDG70WSAD",
     "video_url": "",
     "featured": true,
@@ -44,7 +42,7 @@
     "ram_recommended": "",
     "cpu_minimum": "",
     "gpu_minimum": "",
-    "cover_url": "",
+    "cover_url": "https://raw.githubusercontent.com/katsantonis-archdaemon/ForkHub/refs/heads/main/images/covers/GTA-4.png",
     "screenshots": [],
     "download_url": "",
     "video_url": "",
