@@ -1,10 +1,10 @@
 [
   {
     "id": "GTA-5",
-    "name": "Grand Theft Auto: V",
+    "name": "Grand Theft Auto V",
     "description": "Grand Theft Auto V is an open-world action-adventure game set in Los Santos, where players follow the stories of three criminals as they navigate the criminal underworld through missions, heists and various activities.",
     "category": "Action-Adventure, Open World, Crime, Third-Person Shooter",
-    "version": "Fuzzy port v1.72",
+    "version": "Fuzzy port v1.73.0",
     "release_date": "2013-9-17",
     "size": "81 MB",
     "android_version": "N/A",
@@ -13,11 +13,11 @@
     "ram_recommended": "N/A",
     "cpu_minimum": "N/A",
     "gpu_minimum": "N/A",
-    "cover_url": "https://github.com/katsantonis-archdaemon/ForkHub/blob/main/images/covers/GTA-5.png",
+    "cover_url": "https://raw.githubusercontent.com/katsantonis-archdaemon/ForkHub/refs/heads/main/images/covers/GTA-5.png",
     "screenshots": [
-      "https://github.com/katsantonis-archdaemon/ForkHub/blob/main/images/screenshots/GTA-5.jpg"
+      "https://raw.githubusercontent.com/katsantonis-archdaemon/ForkHub/refs/heads/main/images/screenshots/GTA-5.jpg"
     ],
-    "download_url": "https://github.com/katsantonis-archdaemon/example-port/releases/download/v1.0/example-game.zip",
+    "download_url": "https://ts.buzzheavier.com/d/on50t6r0em1a?v=mmS_JH6HDndozDouf7lNu4toFkZgF8uIygyYsDFgWD6xttIS6u7ZpCEdekztx2s5BGJDH26rzYujWDuEqOGL6UBPZ_6QTETG4t0B7MPrAADMKn4b2zZZ6FbtpxkyBDTGC2b09zgRenLP0k18t_yuQtGDkysj1i-1A-BOzB7Q",
     "video_url": "",
     "featured": true,
     "versions": [],
