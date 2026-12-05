@@ -30,36 +30,4 @@
     "github_repo": "",
     "added_at": 1764450000000
   }
-  
-  {
-    "id": "GTA-6",
-    "name": "Grand Theft Auto VI",
-    "description": "Grand Theft Auto VI is an open-world action-adventure game set in Los Santos, where players follow the stories of three criminals as they navigate the criminal underworld through missions, heists and various activities.",
-    "category": "Action-Adventure, Open World, Crime, Third-Person Shooter",
-    "version": "Fuzzy port v1.73.0",
-    "release_date": "2013-9-17",
-    "size": "80 MB",
-    "android_version": "N/A",
-    "architecture": "N/A",
-    "ram_minimum": "N/A",
-    "ram_recommended": "N/A",
-    "cpu_minimum": "N/A",
-    "gpu_minimum": "N/A",
-    "cover_url": "https://raw.githubusercontent.com/katsantonis-archdaemon/ForkHub/refs/heads/main/images/covers/GTA-5.png",
-    "screenshots": [
-      "https://raw.githubusercontent.com/katsantonis-archdaemon/ForkHub/refs/heads/main/images/screenshots/GTA-5.jpg"
-    ],
-    "download_url": "https://ts.buzzheavier.com/d/cxmawkcuevop?v=aLiX0xdQGFP5dA6CyVWPfBS9QpsJ7w9h64r4hrp0LKcFntR3Yu4Ph-lYukL5yXcqiruHR0m9tJBfg40p18vCa-TTVhy7LebTGU64H7OvqcylSwPp_31nwxOXRAFd5tOGeCc6HPOvcMEktdusvoTDSxGDcOg0RQBbDG70WSAD",
-    "video_url": "",
-    "featured": true,
-    "versions": [],
-    "parts": [],
-    "iso_url": "https://ts.buzzheavier.com/d/6vtq6p1o9aiy?v=VJU5bZaDl0Yd8Ys3wxK0GgPD5LZ1ZDT6Cw0oxcbeyaKuygEfmsA_X0NXetVEx7HgT-GUpSrlzngrq2BSpHaJ_CfN7ivAVX6fPxMJxCvLdZbejCMoXBD5hcYNSr-upXeozbBipWTi3SbAq-nBQMtAevtL0ULRB2PyRq05T04B6cXpJEZv_cPtGtfmDxvc2Wc4iZJfCg",
-    "iso_size": "31 GB",
-    "iso_parts": [],
-    "uploader_name": "ForkHub",
-    "uploader_email": "",
-    "github_repo": "",
-    "added_at": 1764450000001
-  }
 ]
